@@ -1,0 +1,46 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Brad Cassidy Portfolio
+  structure:
+    - type: space
+      key: space-1
+      title: Brad Cassidy Portfolio
+      path: brad-cassidy-portfolio
+      default: true
+      content:
+        directory: ./brad-cassidy-portfolio
+    - type: space
+      key: space-2
+      title: Imported content
+      path: imported-content
+      draft: true
+      content:
+        directory: ./imported-content
+    - type: space
+      key: space-3
+      title: Imported content
+      path: imported-content-1
+      draft: true
+      content:
+        directory: ./imported-content-1
+    - type: space
+      key: space-4
+      title: Imported content
+      path: imported-content-2
+      draft: true
+      content:
+        directory: ./imported-content-2
+    - type: space
+      key: space-5
+      title: Imported content
+      path: imported-content-3
+      draft: true
+      content:
+        directory: ./imported-content-3
+    - type: space
+      key: space-6
+      title: Imported content
+      path: imported-content-4
+      draft: true
+      content:
+        directory: ./imported-content-4
