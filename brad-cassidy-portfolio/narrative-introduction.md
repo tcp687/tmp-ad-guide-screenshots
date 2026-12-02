@@ -1,0 +1,11 @@
+# 🧭 Narrative Introduction
+
+This portfolio showcases the technical communication skills I developed throughout ENG-160 and demonstrates how those skills support my career goals in networking, cybersecurity, and systems administration. I chose GitBook as the platform for this portfolio because it provides a clean, professional way to organize technical documents, projects, and supporting materials in one location. The design focuses on readability and navigation by using clear headings, consistent formatting, and organized sections that make it easy for readers to find information.
+
+The portfolio contains several major deliverables completed throughout the semester, including an instructional document, flyer, recommendation memo, resume, and my final technical writing project. Together, these documents demonstrate my ability to communicate technical information to different audiences while applying the design and communication principles covered in this course.
+
+The project that ties most of this portfolio together is my Active Directory User & Access Management Guide. The guide was developed to provide a beginner-friendly resource for new IT professionals learning Windows Server 2022 and Active Directory. As the semester progressed, I completed an instructional document explaining how to create user accounts in Active Directory Users and Computers, a flyer promoting the guide, and a recommendation memo evaluating portfolio platforms and recommending GitBook as the best option for presenting technical documentation. Each of these assignments helped contribute to the final guide.
+
+Throughout the revision process, I made improvements based on feedback and lessons learned in class. I focused on improving organization, formatting, spacing, readability, and overall usability. One of the biggest lessons I learned was that technical communication is not only about providing accurate information but also about presenting information in a way that is easy for readers to follow and understand.
+
+Overall, this portfolio represents the work I completed during the course as well as the skills I developed along the way. It highlights my growth as a technical communicator and demonstrates my ability to create clear, organized documentation that supports real-world IT tasks and procedures.
